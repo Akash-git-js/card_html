@@ -1,0 +1,45 @@
+.header{
+    background-color: rgb(65, 11, 11);
+    color: white;
+    width: auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.box1,.box2,.box3,.box4,.box5,.box6,.box7,.box8{
+    width: 20%;
+    background-color: bisque;
+}
+
+h2{
+    text-align: center;
+    color: rgba(236, 92, 9, 0.925);
+}
+
+.card{
+    border: 2px solid black;
+    border-radius: 5%;
+}
+
+p{
+    text-align: center;
+}
+
+.cardcontainer{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+@media screen and(max-width:800px){
+    .card{
+        width: 20%;
+    }
+}
+
+img{
+    width: 200px;
+    padding: 10px 35px 10px;
+}
+
